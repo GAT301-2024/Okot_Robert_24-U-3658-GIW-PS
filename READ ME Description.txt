@@ -1,0 +1,73 @@
+
+The above code system uses PIR sensor to detect motion and
+turns on the LED when motion is detected using the microcontroller
+***********************************
+Designed by members of group 4
+Gulu UNIVERSITY
+YEAR ONE Students
+::::::::::::::::::::::::::::
+# Okot Robert 24/U/3658/GIW/PS 💡
+
+This project is an intelligent home lighting system powered by an ESP32. It allows you to control 3 independent LED zones (Living Room, Bedroom, Kitchen) via:
+- ✅ A web-based Wi-Fi dashboard
+- ✅ Manual push-button switches
+- ✅ A PIR sensor for motion-based automation (Living Room)
+
+---
+
+## 🔧 Features
+
+- 🧠 ESP32-controlled with Arduino code
+- 🌐 Web dashboard for remote on/off toggling of all lights
+- 🚶 PIR motion detection for automatic lighting (Living Room)
+- 🖲️ Manual switch fallback for each LED zone
+- ⚡ Regulated 5V power via 7805 circuit
+- 🖥️ Dashboard UI branded as **Allan Systems**
+
+---
+
+## 📦 Components Used
+
+- ESP32 DevKit V1
+- PIR Sensor (HC-SR501)
+- 3x LEDs (or relays for real bulbs)
+- 7805 Voltage Regulator
+- Diode, Capacitors, Resistors, Transistor (2N3904)
+- Switches for manual control
+- 19V DC Adapter input
+
+---
+
+## 🛠️ Setup
+
+1. Flash  to ESP32 using Arduino IDE
+2. Set your Wi-Fi SSID and password in the code
+3. Open Serial Monitor to see local IP address
+4. Access the IP in any browser on the same network
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
